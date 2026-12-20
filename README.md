@@ -18,6 +18,12 @@ To establish initial performance, three different classification models were imp
 | MLP   | 76%                     | 79.6%             |
 | CNN   | 96%                     | 96.6%             |
 
+## Core Models (After Baselines)
+
+- **MLP** — `MLP.ipynb`: Fully connected feedforward neural network.
+- **CNN** — `CNN.ipynb`: Convolutional neural network for spatial feature extraction.
+- **SVM** — `SVM.ipynb`: Support Vector Machine for classification using optimal decision boundaries.
+
 # Future work
 
 Moving forward, we will try to improve the scores even more through a more complex CNN architecture, potentially a ResNet, and a attention based architecture like a Swin Transformer.
