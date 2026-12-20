@@ -20,9 +20,9 @@ To establish initial performance, three different classification models were imp
 
 ## Core Models
 
-- **MLP**: `MLP.ipynb`: Fully connected feedforward neural network.
-- **CNN**: `CNN.ipynb`: Convolutional neural network for spatial feature extraction.
-- **SVM**: `SVM.ipynb`: Support Vector Machine for classification using optimal decision boundaries.
+- **MLP** `MLP.ipynb`: Fully connected feedforward neural network.
+- **CNN** `CNN.ipynb`: Convolutional neural network for spatial feature extraction.
+- **SVM** `SVM.ipynb`: Support Vector Machine for classification using optimal decision boundaries.
 
 # Future work
 
