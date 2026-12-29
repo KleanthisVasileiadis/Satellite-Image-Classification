@@ -8,7 +8,7 @@ In this project we focus on satellite image classification using the EuroSAT dat
 
 # Baselines
 
-To establish initial performance, three different classification models were implemented: a Support Vector Machine(SVM) with hinge loss and L2 regularization, a Multilayer Perceptron(MLP) with two hidden layers and RELU activations, and a Convolutional Neural Network(CNN) with three convolution layers with RELU activations and max-pooling. These models allow us to compare classical machine learning approaches with neural networks and investigate how different architectures perform on multispectral satellite imagery. The accuracy of each model on validation and test set is the following:
+To establish initial performance, three different classification models were implemented: a Support Vector Machine(SVM) with hinge loss and L2 regularization, a Multilayer Perceptron(MLP) with two hidden layers and RELU activations, a Convolutional Neural Network(CNN) with three convolution layers with RELU activations and max-pooling and a Residual Network(ResNet) through skip connections and residual blocks. These models allow us to compare classical machine learning approaches with neural networks and investigate how different architectures perform on multispectral satellite imagery. The accuracy of each model on validation and test set is the following:
 
 **Table: Validation and test accuracy of the baseline models.**
 
@@ -17,13 +17,15 @@ To establish initial performance, three different classification models were imp
 | SVM   | 71.5%                   | 72.2%             |
 | MLP   | 76%                     | 79.6%             |
 | CNN   | 96%                     | 96.6%             |
+| ResNet | 97.3%                  | 97.5%             |
 
 ## Core Models
 
-- **MLP** `MLP.ipynb`: Fully connected feedforward neural network.
-- **CNN** `CNN.ipynb`: Convolutional neural network for spatial feature extraction.
-- **SVM** `SVM.ipynb`: Support Vector Machine for classification using optimal decision boundaries.
+- **SVM** `Baselines/SVM.ipynb`: Support Vector Machine for classification using optimal decision boundaries.
+- **MLP** `Baselines/MLP.ipynb`: Fully connected feedforward neural network.
+- **CNN** `Baselines/CNN.ipynb`: Convolutional neural network for spatial feature extraction.
+- **ResNet** `Baselines/ResNet.ipynb`: Residual Network 
 
 # Future work
 
-Moving forward, we will try to improve the scores even more through a more complex CNN architecture, potentially a ResNet, and a attention based architecture like a Swin Transformer.
+Moving forward, we will try to improve the scores even more through an attention based architecture like a Swin Transformer.
